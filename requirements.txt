@@ -1,0 +1,10 @@
+# Install a PyTorch build appropriate for your GPU before (or together with)
+# these packages. This project was developed on Windows with DirectML.
+carla==0.9.16
+numpy
+opencv-python
+pillow
+torch
+torchvision
+torch-directml
+

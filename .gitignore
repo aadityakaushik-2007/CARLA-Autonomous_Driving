@@ -1,0 +1,36 @@
+# Python environments and generated Python files
+carla-env/
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated training data (large and reproducible with dataset_generator.py)
+dataset/images/
+dataset/masks/
+dataset/splits/
+
+# Trained-model artifacts and experiment outputs
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+runs/
+logs/
+
+# Local archives and recordings
+*.zip
+*.mp4
+*.avi
+
